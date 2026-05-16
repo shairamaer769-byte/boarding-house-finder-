@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Boarding House Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-home"></i> Boarding House Finder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="listings.html">Listings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold text-dark">Contact Us</h1>
+            <p class="lead text-secondary">Get in touch with us</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <h2 class="fw-bold mb-4">Get in Touch</h2>
+                    
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2"><i class="fas fa-envelope text-primary me-2"></i>Email</h5>
+                        <p class="text-muted">
+                            <a href="mailto:shaira.mae.ramirez@email.com" class="text-decoration-none">shaira.mae.ramirez@email.com</a>
+                        </p>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2"><i class="fas fa-phone text-primary me-2"></i>Phone</h5>
+                        <p class="text-muted">
+                            <a href="tel:+639123456789" class="text-decoration-none">+63 9123 456 789</a>
+                        </p>
+                        <a href="tel:+639123456789" class="btn btn-primary btn-sm">
+                            <i class="fas fa-phone"></i> Call Now
+                        </a>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2"><i class="fas fa-comments text-primary me-2"></i>WhatsApp</h5>
+                        <p class="text-muted">Chat with us on WhatsApp for quick responses.</p>
+                        <a href="https://wa.me/639123456789?text=Hi!%20I%20have%20a%20question%20about%20boarding%20houses" target="_blank" class="btn btn-success btn-sm">
+                            <i class="fab fa-whatsapp"></i> Message on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5 class="fw-bold mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i>Location</h5>
+                        <p class="text-muted">Metro Manila, Philippines</p>
+                    </div>
+
+                    <hr>
+
+                    <div class="mt-4">
+                        <h5 class="fw-bold mb-3">Follow Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn btn-outline-primary btn-sm rounded-circle" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline-primary btn-sm rounded-circle" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline-primary btn-sm rounded-circle" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline-primary btn-sm rounded-circle" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-4 p-md-5">
+                            <h3 class="fw-bold mb-4">Send us a Message</h3>
+                            <form id="contactForm" onsubmit="handleContactForm(event)">
+                                <div class="row mb-3">
+                                    <div class="col-6">
+                                        <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                                        <input type="text" class="form-control form-control-lg" id="fullName" name="fullName" required>
+                                    </div>
+                                    <div class="col-6">
+                                        <label for="email" class="form-label fw-semibold">Email Address</label>
+                                        <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label fw-semibold">Phone Number</label>
+                                    <input type="tel" class="form-control form-control-lg" id="phone" name="phone">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label fw-semibold">Subject</label>
+                                    <select class="form-select form-select-lg" id="subject" name="subject" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="inquiry">General Inquiry</option>
+                                        <option value="listing">Listing Question</option>
+                                        <option value="partnership">Partnership</option>
+                                        <option value="feedback">Feedback</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="message" class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control" id="message" name="message" rows="6" placeholder="Tell us more about your inquiry..." required></textarea>
+                                </div>
+
+                                <div class="form-check mb-4">
+                                    <input class="form-check-input" type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        I agree to be contacted regarding my inquiry
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </form>
+                            <div id="formMessage" class="alert mt-3" style="display:none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">Our Location</h2>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3860.6439903789606!2d121.0263897!3d14.5995124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c7f5d5d5d5d5%3A0x5d5d5d5d5d5d5d5d!2sMetro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sph!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6">
+                    <h5>Boarding House Finder</h5>
+                    <p class="text-muted">Your trusted platform for finding the perfect home.</p>
+                </div>
+                <div class="col-6 text-md-end">
+                    <p class="mb-2"><strong>Developed by:</strong> Shaira Mae E. Ramirez</p>
+                    <p class="text-muted small">© 2026 All Rights Reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

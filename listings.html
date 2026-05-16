@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listings - Boarding House Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-home"></i> Boarding House Finder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="listings.html">Listings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold text-dark">All Listings</h1>
+            <p class="lead text-secondary">Explore our collection of boarding houses</p>
+        </div>
+    </section>
+
+    <!-- Filters and Listings -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Sidebar Filters -->
+                <div class="col-3 mb-4">
+                    <div class="card border-0 shadow-sm sticky-top" style="top: 100px;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold mb-4">Filters</h5>
+                            
+                            <!-- Category Filter -->
+                            <div class="mb-4">
+                                <h6 class="mb-3">Category</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="male" id="filterMale">
+                                    <label class="form-check-label" for="filterMale">Male Only</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="female" id="filterFemale">
+                                    <label class="form-check-label" for="filterFemale">Female Only</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input filter-checkbox" type="checkbox" value="airconditioned" id="filterAC">
+                                    <label class="form-check-label" for="filterAC">Airconditioned</label>
+                                </div>
+                            </div>
+
+                            <!-- Price Range Filter -->
+                            <div class="mb-4">
+                                <h6 class="mb-3">Price Range (Monthly)</h6>
+                                <div class="row g-2">
+                                    <div class="col-6">
+                                        <input type="number" class="form-control form-control-sm" id="priceMin" placeholder="Min">
+                                    </div>
+                                    <div class="col-6">
+                                        <input type="number" class="form-control form-control-sm" id="priceMax" placeholder="Max">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Clear Filters -->
+                            <button class="btn btn-outline-primary w-100">Clear Filters</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Listings Grid -->
+                <div class="col-9">
+                    <div class="row g-4" id="listingsContainer">
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="spacious-dormitory-room-rows-bunk-beds-bright-natural-light-362197800.webp" alt="Sunrise Haven" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Sunrise Haven</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge male">Male Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Budget-friendly dormitory with modern amenities.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Makati</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱6,000</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Common Kitchen</li>
+                                        <li>Laundry</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱3,000/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="573587612.jpg" alt="Modern Living Suites" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Modern Living Suites</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge airconditioned">Airconditioned</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Modern suites with premium amenities.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Mandaluyong</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱10,000</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>Air-conditioned</li>
+                                        <li>WiFi</li>
+                                        <li>Gym</li>
+                                        <li>Parking</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱5,000/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop" alt="Cool Breeze Residences" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Cool Breeze Residences</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge female">Female Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Comfortable rooms with great ventilation.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Manila</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱8,000</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Common Kitchen</li>
+                                        <li>Laundry</li>
+                                        <li>Security Guard</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱4,000/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="cozi-corner-self-catering.jpg" alt="Garden View Boarding" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Garden View Boarding</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge male">Male Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Budget-friendly option with beautiful garden views.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Pasig</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱7,600</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Common Kitchen</li>
+                                        <li>Parking</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱3,800/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="465232177.jpg" alt="Sisters Sanctuary" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Sisters Sanctuary</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge female">Female Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Secure accommodation designed specifically for female residents.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Quezon City</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱8,400</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Common Kitchen</li>
+                                        <li>Laundry</li>
+                                        <li>Security Guard</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱4,200/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="toh56jug2hr1yp5.jpg" alt="Arctic Comfort Plaza" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Arctic Comfort Plaza</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge airconditioned">Airconditioned</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Premium airconditioned rooms with gym and recreational facilities.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Taguig</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱11,600</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>Air-conditioned</li>
+                                        <li>WiFi</li>
+                                        <li>Gym</li>
+                                        <li>Parking</li>
+                                        <li>Lounge</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱5,800/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="OIP.webp" alt="Unity Dorms" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Unity Dorms</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge male">Male Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Dormitory-style accommodation with community feel and sports facilities.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Parañaque</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱7,000</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Common Kitchen</li>
+                                        <li>Sports Court</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱3,500/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="Screenshot_2025_05_31_125246_62aac99e9185534c7920f9ef33755e01.png" alt="Empowered Women's Hostel" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Empowered Women's Hostel</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge female">Female Only</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Empowering female residents with safe and supportive community.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Las Piñas</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱8,000</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>WiFi</li>
+                                        <li>Laundry</li>
+                                        <li>24/7 Security</li>
+                                        <li>Common Kitchen</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱4,000/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 fade-in-up">
+                            <div class="card h-100 shadow-sm">
+                                <img src="7ff3bb2fbbffdd4778d9fc4d5a83d4ef.jpg" alt="Chill Zone Residences" class="card-img-top">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Chill Zone Residences</h5>
+                                    <div class="mb-2">
+                                        <span class="category-badge airconditioned">Airconditioned</span>
+                                    </div>
+                                    <p class="card-text text-muted small">Airconditioned comfort with pool facilities in Cebu's best location.</p>
+                                    <div class="mb-3">
+                                        <p class="mb-1"><i class="fas fa-map-marker-alt text-primary me-2"></i><strong>Cebu</strong></p>
+                                        <p class="mb-0"><i class="fas fa-door-open text-primary me-2"></i>Security: ₱9,600</p>
+                                    </div>
+                                    <ul class="amenities-list small">
+                                        <li>Air-conditioned</li>
+                                        <li>WiFi</li>
+                                        <li>Pool</li>
+                                        <li>Parking</li>
+                                    </ul>
+                                    <div class="price-badge mt-auto mb-3">₱4,800/month</div>
+                                    <div class="d-grid gap-2">
+                                        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="noResults" class="text-center py-5" style="display:none;">
+                        <p class="text-muted">No listings found matching your filters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6">
+                    <h5>Boarding House Finder</h5>
+                    <p class="text-muted">Your trusted platform for finding the perfect home.</p>
+                </div>
+                <div class="col-6 text-md-end">
+                    <p class="mb-2"><strong>Developed by:</strong> Shaira Mae E. Ramirez</p>
+                    <p class="text-muted small">© 2026 All Rights Reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
